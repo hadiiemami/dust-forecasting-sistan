@@ -60,9 +60,9 @@ All scenarios incorporate:
 
 | Model | MAE | RMSE | R² | Rank |
 |-------|-----|------|-----|------|
-| **XGBoost** | **0.029** | **0.038** | **0.857** | 🥇 |
-| SARIMAX | 0.039 | 0.051 | 0.740 | 🥈 |
-| Prophet | 0.040 | 0.052 | 0.721 | 🥉 |
+| **XGBoost** | **0.029** | **0.038** | **0.857** | 1 |
+| SARIMAX | 0.039 | 0.051 | 0.740 | 2 |
+| Prophet | 0.040 | 0.052 | 0.721 | 3 |
 | Seasonal Naïve | 0.041 | 0.056 | 0.686 | 4th |
 
 ### Future Projections (2026–2035)
@@ -106,20 +106,6 @@ python dust_forecasting_complete.py
 
 ---
 
-## 📁 What's Included
-
-```
-📦 dust-forecasting-sistan/
-│
-├── 📄 README.md                          # You are here
-├── 📄 requirements.txt                   # Python dependencies
-├── 📓 dust_forecasting_complete.ipynb    # Complete analysis (main file)
-│
-└── 📂 outputs/                           # Auto-generated results
-    ├── 📊 17 publication-ready figures
-    ├── 📋 2 comparison tables (CSV)
-    └── 📄 Final report (TXT)
-```
 
 **Note:** Simply run the `.ipynb` file and all outputs will be generated automatically!
 
@@ -151,27 +137,6 @@ Both models project stable mean AOD (~0.20) with realistic seasonal cycles and o
 3. **Climate scenario analysis** reveals non-linear dust-drought feedbacks
 4. **Operational insights:** ML for nowcasting (1–3 months), time series for decadal projections
 
----
-
-## 📚 Citation
-
-If you use this code or methodology, please cite:
-
-```bibtex
-@article{yourname2025dust,
-  title={Machine Learning Outperforms Classical Time Series for Monthly Dust 
-         Aerosol Forecasting Over Sistan and Baluchestan (2005-2035)},
-  author={Your Name and Co-Authors},
-  journal={[Journal Name]},
-  year={2025},
-  note={Under review}
-}
-```
-
-**Preprint:** [Link to be added]  
-**Paper:** [Link upon acceptance]
-
----
 
 ## 🛠️ Technical Details
 
@@ -214,22 +179,11 @@ Contributions welcome! Potential enhancements:
 
 Open an issue or submit a pull request!
 
----
-
-## 📄 License
-
-MIT License - Free to use, modify, and distribute with attribution.
-
-See [LICENSE](LICENSE) for full text.
-
----
 
 ## 👥 Authors
 
-**[Your Name]**  
-[Your Institution]  
-📧 your.email@domain.com  
-🔗 [ORCID](https://orcid.org/0000-0000-0000-0000)
+**Hadi Emami**  
+📧 hadiemami1995@domain.com  
 
 ---
 
@@ -242,13 +196,6 @@ See [LICENSE](LICENSE) for full text.
 
 ---
 
-## 📞 Contact & Support
-
-💬 Questions? Open an [issue](https://github.com/yourusername/dust-forecasting-sistan/issues)  
-📧 Email: your.email@domain.com  
-🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)  
-
----
 
 ## 🌟 Support This Project
 
@@ -257,15 +204,7 @@ If this research helped your work:
 - 🔗 Cite our paper
 - 📢 Share with colleagues
 
----
 
-## 📅 Version History
-
-- **v1.0 (Jan 2025):** Initial release with complete analysis
-- **v1.1 (Feb 2025):** Added publication reference (pending)
-- **Future:** Real-time forecasting API (planned)
-
----
 
 <div align="center">
 
